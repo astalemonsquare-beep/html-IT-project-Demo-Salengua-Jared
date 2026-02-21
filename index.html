@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>IT Project Demo- Video Pratice</title>
+    </head>
+    <body>
+
+        <h1>Project demonstration: Web scraper 1.0</h1>
+        <hr>
+
+        <video width="800" height="450" control poster="https.//via.placeholder.com/800x450.png?text=click+to+watch+demo" muted>
+
+            <source src="./assets/videos/The Web Development Process.mp4" type="video/mp4">
+            <source src="./assets/videos/The Web Development Process.mp4" type="video/webm">
+            <source src="./assets/videos/The Web Development Process.mp4" type="video/ogg">
+
+            <track label="English" kind="subtitles" srclang="en" src="subtitle_en.vtt" default>
+            <track label="spanish" kind="subtitles" srclang="es" src="subtitle_es.vtt">
+
+            Your browser does not support the HTML5 video tag. Please upgrade your browser.
+        </video>
+        
+        <br>
+
+        <h3>Video controls practice</h3>
+        <ul>
+            <li><strong>Autoplay:</strong> add <code>autoplay</code> to the tag to start immediately (usually requires<code>muted</code>).</li>
+            <li><strong>Loop:</strong> Add <code>loop</code> to make the video strat automatically.</li>
+            <li><strong>Preload:</strong> use <code>preload="none"</code> (save data), <code>"metadata"</code>(only load duration/size), <code>"auto"</code>(load everything).</li>
+
+        </ul>
+
+        <hr>
+
+        <h3>Bonus: Backround Video Mode</h3>
+        <p>This version often use for hereo header. it plays automatically, loops forever, and has no controls.</p>
+
+        <video width="300" autoplay loop muted playsinline style="Border: 2px solid black;">
+            <source src="./assets/videos/What is HTML _ CSS _ JavaScript_ (Web Development in 3 minutes).mp4" type="video/mp4">
+        </video>
+        
+    </body>
+</html>
